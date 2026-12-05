@@ -1,7 +1,7 @@
 {
   "qq_number": "1721351326",
   "group_number": "1077045422",
-  "updated_at": "2026-10-30T13:23:52+00:00",
+  "updated_at": "2026-12-05T04:32:32+00:00",
   "skins": [
     {
       "name": "咪の奶油樱彩",
@@ -406,6 +406,13 @@
       "thumb": "黑岩射手苹果.bdi_py_26_light_thumb.png",
       "full": "黑岩射手苹果.bdi_py_26_light_thumb.png",
       "file_id": "32b19be33d8093eb8b3de66ca67029b2"
+    },
+    {
+      "name": "小咪の牛乳酸奶碗",
+      "file": "牛乳酸奶碗苹果.bdi",
+      "thumb": "牛乳酸奶碗苹果.bdi_py_26_light_thumb.png",
+      "full": "牛乳酸奶碗苹果.bdi_py_26_light_thumb.png",
+      "file_id": "e794978daf93caa9c091462808bf8cbf"
     }
   ]
 }
